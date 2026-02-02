@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Pentecost Bank</string>
+    <string name="title_activity_main">Pentecost Bank</string>
+    <string name="package_name">com.pentecost.bank</string>
+    <string name="custom_url_scheme">com.pentecost.bank</string>
+</resources>
